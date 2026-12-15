@@ -6,7 +6,7 @@ int main() {
 	ios_base::sync_with_stdio(false);
 	cin.tie(nullptr);
 	
-	int sum = 0, median, a[5];
+	int sum = 0, a[5];
 
 	for (int i = 0; i < 5; i++) {
 		cin >> a[i];
